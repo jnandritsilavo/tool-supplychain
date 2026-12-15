@@ -94,8 +94,13 @@ mysql -u root -p < supplier_performance_mysql.sql
 3. Verify the installation.
 
 ```sql
--- Check table creation (expected: 11 tables)
+-- Check table creation (expected: 9 tables)
 SELECT COUNT(*) FROM information_schema.tables
+WHERE table_schema = 'supplier_performance_db'
+  AND table_type = 'BASE TABLE';
+
+-- Check view creation (expected: 3 views)
+SELECT COUNT(*) FROM information_schema.views
 WHERE table_schema = 'supplier_performance_db';
 
 -- Verify default weights (expected: 4 rows)
