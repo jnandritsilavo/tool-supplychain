@@ -15,7 +15,7 @@ Application web full-stack avec architecture de données relationnelle sophistiq
 - **Système de scoring algorithmique** : Évaluation pondérée automatique basée sur 4 critères (ponctualité 30%, qualité 35%, gestion d'incidents 20%, stabilité des prix 15%)
 - **Moteur d'alertes intelligentes** : Détection proactive des dégradations de performance avec notifications graduées
 - **Tableaux de bord analytiques** : Visualisation comparative et tendances historiques
-- **Base de données normalisée** : 11 tables interconnectées avec procédures stockées et triggers automatisés
+- **Base de données normalisée** : 9 tables interconnectées et 3 vues analytiques avec procédures stockées et triggers automatisés
 
 ## Architecture de Données
 
