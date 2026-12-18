@@ -190,3 +190,7 @@ Please make sure SQL scripts include appropriate test data.
 ## Author
 
 Jean Narivelo - [LinkedIn](https://www.linkedin.com/in/jnarivelo/)
+
+## License
+
+Released under the MIT License. See [LICENSE](LICENSE).
